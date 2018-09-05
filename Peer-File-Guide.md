@@ -1,0 +1,1 @@
+This page will teach you what you need to create a peer file compatible with the IPEDS peer generator. While it's easy to create a custom peer group with the IPEDS Data Center's peer group generator, this IPEDS Longitudinal Trends Generator Project requires peer groups to be in a very specific format with columns for UNITID and Institution Name clearly labeled in a .csv.
