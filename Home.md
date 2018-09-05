@@ -9,6 +9,6 @@ We chose to work in R both because it's well suited to data manipulation and, ev
 ## How do I get started?
 View the [Getting Started](https://github.com/emmamorgan-tufts/IPEDS_longitudinal/wiki/Getting-Started) page of this wiki for more information about getting started. Start by downloading IPEDS data and and dictionary files. You can download full data files directly from the [IPEDS data center](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx). This project only supports years of data for which dictionary files are available in Excel format.
 
-You will also need to select peer institutions to include in your comparison. We recommend creating a comparison group using the IPEDS Data Feedback Report [Comparison Group Generator](https://nces.ed.gov/ipeds/datacenter/Expt/SelectComparisonGroup.aspx). See our guide to creating your Peer File for more information.
+You will also need to select peer institutions to include in your comparison. We recommend creating a comparison group using the IPEDS Data Feedback Report [Comparison Group Generator](https://nces.ed.gov/ipeds/datacenter/Expt/SelectComparisonGroup.aspx). See Peer File Guide for more information.
 
 Once you have your data downloaded and your peer file .csv ready, download our script and follow the instructions to compile your longitudinal peer comparison IPEDS file!
