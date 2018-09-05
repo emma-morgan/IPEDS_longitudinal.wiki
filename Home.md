@@ -7,7 +7,7 @@ IPEDS provides a valuable source for comparisons both over time and with peer in
 We chose to work in R both because it's well suited to data manipulation and, even better, it's free to use! While it can be intimidating to start working in R, our goal with this project is to make a process that is easy to use for anyone who wishes to try.
 
 ## How do I get started?
-View the Getting Started page of this wiki for more information about getting started. Start by downloading IPEDS data and and dictionary files. You can download full data files directly from the [IPEDS data center](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx). This project only supports years of data for which dictionary files are available in Excel format.
+View the [Getting Started](https://github.com/emmamorgan-tufts/IPEDS_longitudinal/wiki/Getting-Started) page of this wiki for more information about getting started. Start by downloading IPEDS data and and dictionary files. You can download full data files directly from the [IPEDS data center](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx). This project only supports years of data for which dictionary files are available in Excel format.
 
 You will also need to select peer institutions to include in your comparison. We recommend creating a comparison group using the IPEDS Data Feedback Report [Comparison Group Generator](https://nces.ed.gov/ipeds/datacenter/Expt/SelectComparisonGroup.aspx). See our guide to creating your Peer File for more information.
 
