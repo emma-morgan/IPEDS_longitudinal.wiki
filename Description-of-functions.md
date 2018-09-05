@@ -1,7 +1,7 @@
 This IPEDS project uses a set of functions to compile IPEDS files. Below is a brief description of each function and its role within the larger project. 
 
 ### merge_IPEDS_data
-This will be your favorite function of the project and is designed to generate your compiled longitudinal peer file with one line of code. This function takes  the location of your specific survey folder containing "Data" and "Dictionary" files and your peer data frame and returns a compiled file with your institutions of interest.
+This will be your favorite function of the project and is designed to generate your compiled longitudinal peer file with one line of code. This function takes **IPEDS_data_location** (the location of your specific survey folder containing "Data" and "Dictionary" files) and peer_UNITIDs (the list of UNITIDs from your peer file .csv) and returns a compiled file with your institutions of interest.
 
 ### acad_year
 Function to assign academic (fiscal) year to IPEDS data file based on the survey type and filename. These assignments are manually managed based on knowledge of IPEDS data. Given a survey filename and type of survey (TABLE_TRIM), this function returns a 4 digit year that indicates the spring of the academic/fiscal year.
